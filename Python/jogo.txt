@@ -1,0 +1,406 @@
+P: Elefante
+D:Tem uma tromba longa que usa para se alimentar e beber.
+D:É o maior animal terrestre.
+D:Tem orelhas grandes que ajudam a regular a temperatura do corpo.
+D:Conhecido por sua grande memória.
+P: Leão
+D:Conhecido como o "Rei da Selva".
+D:Os machos têm uma juba imponente.
+D:Vivem em grupos chamados de "alcateias".
+P: Girafa
+D:É o animal mais alto do mundo.
+D:Tem uma língua longa e escura que usa para alcançar folhas.
+D:Possui manchas únicas em sua pele.
+P: Pinguim
+D:Vive principalmente na Antártica.
+D:Não voa, mas é um excelente nadador.
+D:Tem plumagem preta e branca que se assemelha a um terno.
+P: Canguru
+D:É nativo da Austrália.
+D:Usa suas pernas fortes para saltar grandes distâncias.
+D:As fêmeas têm uma bolsa onde carregam seus filhotes.
+P: Golfinho
+D:É um mamífero marinho altamente inteligente.
+D:Tem um corpo aerodinâmico para nadar rápido.
+D:Comunica-se usando sons e cliques.
+P: Panda
+D:Tem uma pelagem preta e branca característica.
+D:Alimenta-se principalmente de bambu.
+D:É nativo das florestas de montanha da China.
+P: Águia
+D:Tem uma visão extremamente aguçada.
+D:É um símbolo de poder e liberdade em várias culturas.
+D:Possui garras fortes para capturar presas.
+P: Jaguatirica
+D:É um felino encontrado nas Américas.
+D:Tem uma pelagem com manchas e rosetas distintas.
+D:É um excelente escalador e nadador.
+P: Baleia Azul
+D:É o maior animal que já existiu na Terra.
+D:Alimenta-se de krill, pequenos crustáceos.
+D:Pode emitir sons que viajam longas distâncias debaixo d'água.
+P: Relógio
+D:Utilizado para medir o tempo.
+D:Pode ser de pulso, de parede ou de mesa.
+D:Alguns modelos modernos possuem funções como alarme e cronômetro.
+P: Lâmpada
+D:Utilizada para iluminar ambientes.
+D:Pode ser incandescente, fluorescente ou LED.
+D:Muitas são desenhadas para ser eficientes em termos de energia.
+P: Computador
+D:Utilizado para processar e armazenar informações.
+D:Composto por hardware e software.
+D:Pode ser de mesa (desktop) ou portátil (laptop).
+P: Geladeira
+D:Utilizada para conservar alimentos e bebidas.
+D:Funciona através de um sistema de refrigeração.
+D:Pode ter compartimentos separados para congelar alimentos.
+P: Livro
+D:Utilizado para leitura e estudo.
+D:Composto por páginas encadernadas contendo texto ou imagens.
+D:Pode ser de papel ou digital (e-book).
+P: Telefone
+D:Utilizado para comunicação à distância.
+D:Pode ser fixo (telefone de linha) ou móvel (celular).
+D:Modelos modernos permitem acesso à internet e possuem múltiplas funcionalidades.
+P: Chave
+D:Utilizada para abrir e fechar fechaduras.
+D:Pode ter diferentes formas e tamanhos.
+D:Frequentemente usada para segurança em portas, cofres e veículos.
+P: Mochila
+D:Utilizada para carregar objetos de forma prática.
+D:Possui alças para ser carregada nas costas.
+D:Vem em diversos tamanhos e estilos, adequada para diferentes necessidades.
+P: Câmera
+D:Utilizada para capturar imagens e vídeos.
+D:Pode ser digital ou analógica.
+D:Modelos avançados permitem ajustes manuais de foco, exposição e outras configurações.
+P: Caneta
+D:Utilizada para escrever ou desenhar.
+D:Pode ser descartável ou recarregável.
+D:Disponível em várias cores e tipos de tinta, como esferográfica, gel e tinteiro.
+P: Apple
+D:Conhecida por seus produtos de tecnologia de ponta, como iPhone, iPad e MacBook.
+D:Tem um sistema operacional próprio, o iOS e o macOS.
+D:Reconhecida pelo design minimalista e pela inovação contínua em tecnologia.
+P: Nike
+D:Líder mundial em roupas e calçados esportivos.
+D:Seu logo é o icônico "Swoosh" e o slogan "Just Do It".
+D:Patrocina muitos atletas e equipes esportivas de renome mundial.
+P: Sorvete
+D:Sobremesa gelada.
+D:Diversos sabores.
+D:Cone ou pote.
+D:Alimento muito popular no verão.
+P: Coca-Cola
+D:Uma das marcas de refrigerante mais conhecidas globalmente.
+D:Seu logotipo vermelho e branco é instantaneamente reconhecível.
+D:Frequentemente associada a campanhas de marketing icônicas e ao Papai Noel durante o Natal.
+P: Samsung
+D:Multinacional sul-coreana conhecida por seus eletrônicos, como smartphones, televisores e eletrodomésticos.
+D:Compete diretamente com outras grandes marcas de tecnologia, especialmente no mercado de smartphones.
+D:Também é um dos principais fabricantes de chips de memória e displays.
+P: Toyota
+D:Uma das maiores fabricantes de automóveis do mundo.
+D:Reconhecida pela qualidade, durabilidade e inovação, especialmente em tecnologia híbrida (como o Prius).
+D:Tem uma forte presença global com uma ampla gama de veículos, desde compactos até caminhões.
+P: Microsoft
+D:Conhecida principalmente pelo sistema operacional Windows e pelo pacote de software Office.
+D:Também está fortemente envolvida em hardware, como o console de videogame Xbox e os dispositivos Surface.
+D:Líder em soluções de computação em nuvem com a plataforma Azure.
+P: Adidas
+D:Marca de artigos esportivos conhecida por suas três listras.
+D:Produz uma ampla gama de produtos, incluindo roupas, calçados e acessórios esportivos.
+D:Patrocina eventos esportivos importantes e equipes de destaque no futebol.
+P: Google
+D:Iniciou como um motor de busca, mas agora oferece uma vasta gama de serviços, como Gmail, Google Maps e Google Drive.
+D:Desenvolve o sistema operacional Android, utilizado em muitos dispositivos móveis.
+D:Está na vanguarda da inovação tecnológica com projetos em inteligência artificial e carros autônomos (Waymo).
+P: Amazon
+D:Começou como uma livraria online, mas agora é um gigante do comércio eletrônico, vendendo quase tudo.
+D:Oferece serviços de assinatura como o Amazon Prime, que inclui entrega rápida e acesso a streaming de vídeos e músicas.
+D:É um dos maiores provedores de serviços de computação em nuvem com o Amazon Web Services (AWS).
+P: Starbucks
+D:Rede mundial de cafeterias conhecida por suas bebidas de café personalizadas.
+D:Oferece uma experiência de consumo única com wi-fi gratuito e um ambiente acolhedor.
+D:Também vende uma variedade de alimentos, chás e produtos relacionados ao café, como grãos e acessórios.
+P: Pelé
+D:Considerado um dos maiores jogadores de todos os tempos.
+D:Ganhou três Copas do Mundo com a seleção brasileira (1958, 1962 e 1970).
+D:Marcou mais de 1.000 gols em sua carreira.
+P: Diego Maradona
+D:Famoso por sua habilidade excepcional e controle de bola.
+D:Conduziu a Argentina ao título da Copa do Mundo de 1986.
+D:Conhecido pelo famoso gol "A Mão de Deus" e pelo "Gol do Século".
+P: Lionel Messi
+D:Ganhou múltiplas Bolas de Ouro, prêmio dado ao melhor jogador do mundo.
+D:É o maior artilheiro da história do Barcelona e da seleção argentina.
+D:Conhecido por sua incrível driblabilidade, visão de jogo e finalização.
+P: Cristiano Ronaldo
+D:Venceu múltiplas Bolas de Ouro, competindo diretamente com Messi.
+D:É o maior artilheiro da história da Liga dos Campeões da UEFA.
+D:Jogou por clubes como Manchester United, Real Madrid e Juventus, tendo sucesso em todos.
+P: Zinedine Zidane
+D:Famoso por sua elegância e controle de bola no meio-campo.
+D:Conduziu a França ao título da Copa do Mundo de 1998 e da Eurocopa de 2000.
+D:Marcou dois gols na final da Copa do Mundo de 1998 contra o Brasil.
+P: Johan Cruyff
+D:Um dos maiores expoentes do "Futebol Total" holandês.
+D:Três vezes vencedor da Bola de Ouro.
+D:Conduziu o Ajax a três títulos consecutivos da Liga dos Campeões (1971-1973).
+P: Ronaldo Nazário
+D:Conhecido como "Fenômeno" por sua velocidade, dribles e finalizações.
+D:Ganhou duas Copas do Mundo com o Brasil (1994, 2002).
+D:Foi eleito o Melhor Jogador do Mundo pela FIFA três vezes.
+P: Ronaldinho Gaúcho
+D:Reconhecido por seu estilo de jogo alegre e habilidades técnicas excepcionais.
+D:Venceu a Copa do Mundo de 2002 com o Brasil.
+D:Ganhou a Bola de Ouro em 2005 e foi uma peça-chave no Barcelona.
+P: Cassio Ramos
+D:Idolo no Corinthians.
+D:Um dos maiores goleiros brasoleiros de sua geração.
+D:conhecido por sua beleza indescritivel.
+D:Neto
+D:auto proclamado de craque
+D:Possui um programa na band 
+D:Jogou no Corinthians
+P: Real Madrid
+D:Conquistou a Liga dos Campeões da UEFA 14 vezes, um recorde.
+D:É conhecido por atrair jogadores de renome mundial, como Cristiano Ronaldo, Zidane e Ronaldo Nazário.
+D:O estádio do clube, Santiago Bernabéu, é um dos mais icônicos do mundo.
+P: FC Barcelona
+D:Tem uma rivalidade histórica com o Real Madrid, conhecida como "El Clásico".
+D:Conhecido pelo estilo de jogo "tiki-taka", desenvolvido por Johan Cruyff e aprimorado por Pep Guardiola.
+D:Lar de grandes jogadores como Lionel Messi, Ronaldinho e Xavi.
+P: Manchester United
+D:Um dos clubes mais bem-sucedidos da Inglaterra, com 20 títulos da Premier League.
+D:Famoso por seu período dourado sob a liderança de Sir Alex Ferguson.
+D:Produziu e atraiu estrelas como George Best, Eric Cantona e Cristiano Ronaldo.
+P: Bayern de Munique
+D:O clube mais bem-sucedido da Alemanha, com mais de 30 títulos da Bundesliga.
+D:Conquistou a Liga dos Campeões da UEFA 6 vezes.
+D:Conhecido por sua forte academia de jovens e pelo desenvolvimento de talentos locais.
+P: Juventus
+D:O clube mais bem-sucedido da Itália, com mais de 35 títulos da Serie A.
+D:Conhecido por sua defesa sólida e jogadores lendários como Alessandro Del Piero e Gianluigi Buffon.
+D:Conquistou a Liga dos Campeões da UEFA 2 vezes.
+P: Liverpool
+D:Um dos times que conquistou a Liga dos Campeões da UEFA 6 vezes.
+D:Tem uma rivalidade histórica com o Manchester United, conhecida como o "North-West Derby".
+D:Teve uma era de ouro nos anos 70 e 80 e recentemente reconquistou a Premier League em 2020.
+P: AC Milan
+D:Venceu a Liga dos Campeões da UEFA 7 vezes.
+D:Conhecido por seus defensores lendários, como Paolo Maldini e Franco Baresi.
+D:Teve uma era de sucesso nos anos 80 e 90 sob a liderança de Arrigo Sacchi e Fabio Capello.
+P: Paris Saint-Germain
+D:Dominou o futebol francês nos últimos anos com vários títulos da Ligue 1.
+D:Conhecido por suas contratações de estrelas como Neymar, Kylian Mbappé e Lionel Messi.
+D:Buscando conquistar sua primeira Liga dos Campeões da UEFA.
+P: Ajax
+D:Conhecido por sua excelente academia de jovens, que produziu talentos como Johan Cruyff e Dennis Bergkamp.
+D:Venceu a Liga dos Campeões da UEFA 4 vezes.
+D:Famoso pelo estilo de jogo ofensivo e pelo "Futebol Total" dos anos 70.
+P: Chelsea
+D:Conquistou a Liga dos Campeões da UEFA 2 vezes, mais recentemente em 2021.
+D:Tem uma rivalidade acirrada com o Arsenal, conhecida como o "London Derby".
+D:Ganhou o mundial de clubes em cima do Palmeiras.
+P: Flamengo
+D:Tem uma das maiores torcidas do Brasil e é conhecido como "Mengão".
+D:Conquistou a Copa Libertadores da América 3 vezes (1981, 2019, 2022).
+D:Seu estádio, o Maracanã, é um dos mais icônicos do mundo.
+P: São Paulo
+D:Venceu a Copa Libertadores da América 3 vezes (1992, 1993, 2005).
+D:Conquistou o Mundial de Clubes da FIFA 3 vezes (1992, 1993, 2005).
+D:Conhecido por sua forte academia de jovens, produzindo talentos como Kaká e Casemiro.
+P: Palmeiras
+D:Time Bi-Reibaixado
+D:Piada no futebol nacional por não ter um titulo Mundial de clubes
+D:Famoso por ser beneficiado por ser ajudado pela arbritragem
+P: Santos
+D:Conhecido por revelar grandes talentos como Pelé e Neymar.
+D:Conquistou a Copa Libertadores da América 3 vezes (1962, 1963, 2011).
+D:Seu estilo de jogo ofensivo é conhecido como "Meninos da Vila".\
+P: Corinthians.
+D:Tem uma das torcidas mais fervorosas do Brasil, conhecida como "Gaviões da Fiel".
+D:Conquistou a Copa Libertadores da América em 2012.
+D:Venceu o Mundial de Clubes da FIFA duas vezes (2000, 2012).
+P: Grêmio
+D:Conquistou a Copa Libertadores da América 3 vezes (1983, 1995, 2017).
+D:Suas cores ão fortemente vinculadas a Azul e Branco
+D:Um dos maiores times do Sul 
+P: Internacional
+D:Conquistou a Copa Libertadores da América 2 vezes (2006, 2010).
+D:Venceu o Mundial de Clubes da FIFA em 2006.
+D:Tem uma forte rivalidade com o Grêmio, conhecida como "Grenal".
+P: Cruzeiro
+D:Conquistou a Copa Libertadores da América 2 vezes (1976, 1997).
+D:Conhecido por revelar talentos como Ronaldo Fenômeno e Tostão.
+D:Seu estádio, Mineirão, é um dos mais importantes do Brasil.
+P: Atlético Mineiro
+D:Conquistou a Copa Libertadores da América em 2013.
+D:Tem uma torcida apaixonada, conhecida como "Galo Doido".
+D:Seu estádio, se chama Arena MRV
+P: Botafogo
+D:Conhecido por sua história rica e por revelar grandes talentos como Garrincha e Jairzinho.
+D:Conquistou o Campeonato Brasileiro duas vezes (1968, 1995).
+D:Entregou o Brasileirão 2023 ao Palmeiras na reta final
+P: The Legend of Zelda: Breath of the Wild
+D:Um jogo de ação-aventura em mundo aberto da Nintendo.
+D:Revolucionou a franquia Zelda com um vasto e interativo mundo aberto.
+D:Focado em exploração e solução de quebra-cabeças, com liberdade para abordar os objetivos na ordem desejada.
+P: The Witcher 3: Wild Hunt
+D:Um RPG de ação desenvolvido pela CD Projekt Red.
+D:Baseado na série de livros de Andrzej Sapkowski.
+D:Famoso por sua narrativa envolvente, missões secundárias complexas e um vasto mundo aberto.
+P: Red Dead Redemption 2
+D:Um jogo de ação-aventura desenvolvido pela Rockstar Games.
+D:Prequela de Red Dead Redemption, ambientado no final do século XIX.
+D:Aclamado por seu enredo profundo, personagens bem desenvolvidos e mundo detalhado.
+P: Minecraft
+D:Um jogo de construção e sobrevivência desenvolvido pela Mojang Studios.
+D:Oferece um mundo infinito onde os jogadores podem construir, explorar e sobreviver.
+D:Extremamente popular devido à sua criatividade ilimitada e atualizações constantes.
+P: The Elder Scrolls V: Skyrim
+D:Um RPG de ação desenvolvido pela Bethesda Game Studios.
+D:Ambientado em um vasto mundo aberto de fantasia repleto de dragões e missões épicas.
+D:Famoso por sua jogabilidade livre e comunidade de mods ativa.
+P: Grand Theft Auto V
+D:Um jogo de ação e aventura desenvolvido pela Rockstar Games.
+D:Apresenta três protagonistas jogáveis em um mundo aberto inspirado em Los Angeles.
+D:Conhecido por sua narrativa envolvente, mundo detalhado e multiplayer online expansivo.
+P: Super Mario Odyssey
+D:Um jogo de plataforma 3D da Nintendo para o Nintendo Switch.
+D:Mario explora diversos mundos temáticos para resgatar a Princesa Peach de Bowser.
+D:Introduz o chapéu Cappy, que Mario pode usar para capturar e controlar inimigos e objetos.
+P: Dark Souls
+D:Um RPG de ação desenvolvido pela FromSoftware.
+D:Conhecido por sua dificuldade elevada e combate desafiador.
+D:Oferece um mundo interconectado com uma narrativa contada através do ambiente e itens.
+P: The Last of Us Part II
+D:Um jogo de ação-aventura desenvolvido pela Naughty Dog.
+D:Sequência de The Last of Us, focada na história de vingança de Ellie.
+D:Aclamado por sua narrativa emocional, personagens complexos e gráficos impressionantes.
+P: Fortnite
+D:Um jogo de battle royal desenvolvido pela Epic Games.
+D:Combina construção e combate em uma luta para ser o último sobrevivente.
+D:Extremamente popular com modos de jogo variados e eventos em tempo real.
+P: PlayStation 2
+D:Lançado em 2000 pela Sony.
+D:É o console mais vendido de todos os tempos, com mais de 155 milhões de unidades vendidas.
+D:Oferecia uma vasta biblioteca de jogos e introduziu o formato DVD nos videogames.
+P: Nintendo DS
+D:Lançado em 2004 pela Nintendo.
+D:É o console portátil mais vendido de todos os tempos, com mais de 154 milhões de unidades vendidas.
+D:Apresentava uma tela dupla e suporte para jogos em cartucho.
+P: Game Boy
+D:Lançado em 1989 pela Nintendo.
+D:vendeu mais de 118 milhões de unidades.
+D:pioneiro no mercado de consoles portáteis e apresentava uma biblioteca de jogos extensa.
+P: PlayStation 4
+D:Lançado em 2013 pela Sony.
+D:Vendeu mais de 116 milhões de unidades até o final de 2020.
+D:Introduziu melhorias gráficas significativas, como resolução 4K e suporte a realidade virtual.
+P: Nintendo Wii
+D:Lançado em 2006 pela Nintendo.
+D:Vendeu mais de 101 milhões de unidades.
+D:Conhecido por sua jogabilidade inovadora com controles de movimento e por atrair um público mais amplo.
+P: PlayStation
+D:Lançado em 1994 pela Sony.
+D:Revolucionou a indústria de videogames com gráficos 3D e CDs como mídia de armazenamento.
+D:Vendeu mais de 102 milhões de unidades.
+P: Nintendo Switch
+D:Lançado em 2017 pela Nintendo.
+D:É um console híbrido que pode ser usado tanto como um console doméstico quanto como um console portátil.
+D:Vendeu mais de 89 milhões de unidades até o final de 2021.
+P: PlayStation 3
+D:Lançado em 2006 pela Sony.
+D:Introduziu o formato Blu-ray nos videogames.
+D:Vendeu mais de 87 milhões de unidades.
+P: Xbox 360
+D:Lançado em 2005 pela Microsoft.
+D:Conhecido por sua robusta comunidade online e pelo serviço Xbox Live.
+D:Vendeu mais de 84 milhões de unidades.
+P: PSP
+D:Lançado em 2004 pela Sony.
+D:Foi o primeiro console portátil da Sony.
+D:Vendeu mais de 80 milhões de unidades e apresentava uma biblioteca diversificada de jogos
+P: Matrix
+D:Um clássico de ficção científica dirigido por The Wachowskis.
+D:Conhecido por seus efeitos visuais inovadores e pela abordagem filosófica.
+D:Explora temas de realidade virtual, controle da mente e libertação.
+P: Crepúsculo dos Deuses
+D:Um drama dirigido por Billy Wilder.
+D:Um olhar sombrio sobre os bastidores de Hollywood.
+D:Destaca a decadência da estrela do cinema mudo Norma Desmond.
+P: O Silêncio dos Inocentes
+D:Um thriller psicológico dirigido por Jonathan Demme.
+D:Estrelado por Jodie Foster e Anthony Hopkins.
+D:Conhecido pela atuação memorável de Hopkins como o serial killer canibal Hannibal Lecter.
+P: De Volta para o Futuro
+D:Um clássico de ficção científica dirigido por Robert Zemeckis.
+D:Uma aventura divertida sobre viagem no tempo.
+D:Estrelado por Michael J. Fox e Christopher Lloyd.
+P: O Grande Truque
+D:Dirigido por Christopher Nolan, este filme é um drama de mistério ambientado no mundo do ilusionismo.
+D:Apresenta uma narrativa não linear e reviravoltas surpreendentes.
+D:Estrelado por Hugh Jackman e Christian Bale.
+P: Clube da Luta
+D:Um drama psicológico dirigido por David Fincher.
+D:Explora a alienação moderna e a masculinidade tóxica.
+D:Estrelado por Edward Norton e Brad Pitt.
+P: Interestelar
+D:Dirigido por Christopher Nolan, este épico de ficção científica segue uma equipe de exploradores que viajam através de um buraco de minhoca em busca de um novo lar para a humanidade.
+D:É elogiado por seus efeitos visuais impressionantes e abordagem científica rigorosa.
+D:Estrelado por Matthew McConaughey e Anne Hathaway.
+P: A Origem
+D:Dirigido por Christopher Nolan, este filme de ficção científica acompanha um ladrão de ideias que entra nos sonhos das pessoas para roubar informações.
+D:É conhecido por sua trama intricada, efeitos visuais impressionantes e conceitos filosóficos complexos.
+D:Estrelado por Leonardo DiCaprio e Joseph Gordon-Levitt.
+P: O Grande Lebowski
+D:Uma comédia dirigida pelos irmãos Coen.
+D:Segue um preguiçoso chamado "The Dude" envolvido em uma série de eventos bizarros.
+D:Cultuado por seu humor excêntrico e diálogos memoráveis.
+P: A Viagem de Chihiro
+D:Um filme de animação dirigido por Hayao Miyazaki.
+D:Uma jornada mágica de uma garota que se perde em um mundo espiritual.
+D:Ganhador do Oscar de Melhor Filme de Animação e aclamado pela crítica.
+P: Japão
+D:Conhecido por sua rica cultura tradicional, incluindo cerimônias de chá, sumô e teatro kabuki.
+D:Lar de algumas das cidades mais modernas e tecnologicamente avançadas do mundo, como Tóquio e Osaka.
+D:Famoso por sua culinária única, que inclui sushi, ramen e tempura.
+P: Itália
+D:Renomada por sua arte e arquitetura, com cidades históricas como Roma, Florença e Veneza.
+D:Famosa por sua deliciosa culinária, incluindo pizza, massas e gelato.
+D:Lar de algumas das paisagens mais deslumbrantes do mundo, como a costa de Amalfi e a Toscana.
+P: Brasil
+D:Conhecido por suas praias paradisíacas, como Copacabana e Ipanema no Rio de Janeiro e Jericoacoara no Ceará.
+D:Famoso por suas festas e carnavais animados, especialmente no Rio de Janeiro e em Salvador.
+D:Possui uma biodiversidade incrível, com a Floresta Amazônica, o Pantanal e as Cataratas do Iguaçu.
+P: Estados Unidos
+D:Lar de diversas paisagens, desde praias ensolaradas na Califórnia até os picos nevados do Alasca.
+D:Conhecido por sua influência cultural global, especialmente em Hollywood e na indústria do entretenimento.
+D:Possui cidades cosmopolitas e vibrantes, como Nova York, Los Angeles e Chicago.
+P: França
+D:Conhecida por sua culinária sofisticada e vinhos de renome mundial.
+D:Lar de monumentos icônicos, como a Torre Eiffel, o Louvre e o Palácio de Versalhes.
+D:Famosa por sua moda e estilo, com Paris sendo um dos principais centros da moda no mundo.
+P: Austrália
+D:Conhecida por sua natureza exuberante, como a Grande Barreira de Corais, Uluru e as Blue Mountains.
+D:Famosa por sua vida selvagem única, incluindo cangurus, coalas e wombats.
+D:Possui algumas das praias mais bonitas do mundo, como Bondi Beach em Sydney e Whitehaven Beach em Whitsunday Island.
+P: Índia
+D:Lar de uma rica história e cultura, com monumentos antigos como o Taj Mahal, o Templo de Lótus e os Templos de Khajuraho.
+D:Famosa por sua culinária diversificada e picante, que varia de norte a sul e leste a oeste.
+D:Possui uma variedade impressionante de paisagens, desde as montanhas do Himalaia até as praias de Goa.
+P: Canadá
+D:Conhecido por sua natureza deslumbrante, incluindo as Montanhas Rochosas, os lagos de água doce e as vastas florestas.
+D:Possui cidades modernas e multiculturais, como Toronto, Vancouver e Montreal.
+D:Famoso por seu alto padrão de vida e qualidade de vida, além de um sistema de saúde público de alta qualidade.
+P: China
+D:Lar de uma das civilizações mais antigas do mundo, com uma rica história e cultura.
+D:Famosa por seus marcos históricos, como a Grande Muralha, a Cidade Proibida e os Guerreiros de Terracota.
+D:Conhecida por sua culinária variada e deliciosa, com pratos regionais como Dim Sum, Pato de Pequim e Sichuan Hot Pot.
+P: Rússia
+D:Conhecida por sua vastidão geográfica e diversidade cultural, que se estende da Europa Oriental à Ásia.
+D:Famosa por sua rica herança cultural, incluindo a música clássica russa, a literatura e a dança.
+D:Possui algumas das cidades mais emblemáticas do mundo, como Moscou, São Petersburgo e Vladivostok.
